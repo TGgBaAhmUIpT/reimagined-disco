@@ -4,7 +4,7 @@ Temporizador de entrenamiento para el móvil. Cada archivo `.html` es una app
 completa y autónoma: sin dependencias, sin servidor y sin datos que salgan del
 navegador. Se abre y funciona.
 
-**`index.html` es siempre la rutina del mes en curso** (ahora, **noviembre de
+**`index.html` es siempre la rutina del mes en curso** (ahora, **diciembre de
 2026**). Los meses anteriores se archivan con su nombre (ver [Archivo](#archivo)).
 
 ## Cómo usarlo
@@ -42,28 +42,26 @@ de una app de chat o de un gestor de archivos, por ejemplo). Ábrela siempre en
 el navegador real del móvil, desde la URL `https://` de GitHub Pages o desde el
 icono de la pantalla de inicio.
 
-## Noviembre 2026: un solo timer, tres formatos
+## Diciembre 2026: casa A/B, un solo formato
 
-La semana elegida decide qué sesión sale:
+Un único formato para todo el mes: **sesión en casa de ~30 min** (A con
+dominada prona, B con chin-up supino) y **versión reducida de ~14 min**. La
+semana solo decide qué interruptores están desbloqueados.
 
-| Semana | Fechas | Formato | Duración |
-|---|---|---|---|
-| 1-2 | 2-15 nov | **Hotel**: menos series, A/B y versión reducida | ~20 min |
-| 3-4 | 16-29 nov | **Casa**: pierna a 3 series, A/B y versión reducida | ~30 min |
-| 5 | 30 nov | **Test Day**: series al máximo técnico, sin A/B ni versión reducida | ~21 min |
-
-- **Interruptores del mes** (semanas 1-4): «Dormí mal» quita la pausa arriba en
-  la tracción; «Hoy sin barra» cambia la tracción a fila australiana bajo una
-  mesa.
-- **Test Day**: el metrónomo cubre hasta un techo de repeticiones. Cuando la
-  serie termina, pulsa ⏭ y pasas al descanso, donde se recuerda apuntar el
-  resultado. Si el test se aplaza, elige la **Semana 4** y la **Sesión B**.
+- **Novedades**: tracción 5×5 y pike con los pies elevados en una silla (3×4).
+- **Interruptores**: «Dormí poco» quita la pausa arriba en la tracción; «Hoy
+  sin barra» la cambia a fila australiana bajo una mesa; «Freno de tracción»
+  la deja en 5×4; «Pike: de 3×4 a 3×5» es la subida por mérito (desde la
+  semana 3); «Freno del pike» vuelve al pike en el suelo 3×5.
+- **Single-leg RDL**: cada descanso recuerda apuntar las pérdidas de esa serie,
+  pierna por pierna.
 
 ## Archivo
 
 | Archivo | Rutina |
 |---|---|
-| [`index.html`](index.html) | **Noviembre 2026** (actual) |
+| [`index.html`](index.html) | **Diciembre 2026** (actual) |
+| [`timer-rutina-noviembre-2026.html`](timer-rutina-noviembre-2026.html) | Noviembre 2026 |
 | [`timer-rutina-octubre-2026.html`](timer-rutina-octubre-2026.html) | Octubre 2026 |
 | [`timer-rutina-septiembre-2026.html`](timer-rutina-septiembre-2026.html) | Septiembre 2026 |
 | [`timer-rutina-agosto-2026.html`](timer-rutina-agosto-2026.html) | Agosto 2026 |
@@ -82,9 +80,10 @@ La semana elegida decide qué sesión sale:
    archivo.
 
 ```bash
-git mv index.html timer-rutina-noviembre-2026.html
-cp /ruta/al/timer-2026-12.html index.html
-git add -A && git commit -m "Diciembre 2026: nuevo index.html; archiva noviembre"
+git mv index.html timer-rutina-diciembre-2026.html
+git commit -m "Archiva diciembre 2026"
+cp /ruta/al/timer-2027-01.html index.html
+git add -A && git commit -m "Enero 2027: nuevo index.html y documentación"
 ```
 
 ## Cómo se generan
